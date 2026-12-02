@@ -1,6 +1,8 @@
-[![New Relic Community Project header](https://github.com/newrelic/open-source-office/raw/master/examples/categories/images/Community_Project.png)](https://github.com/newrelic/open-source-office/blob/master/examples/categories/index.md#new-relic-community-project)
+[![New Relic Community Project header](https://github.com/newrelic/open-source-office/raw/master/examples/categories/images/Archived.png)](https://github.com/newrelic/open-source-office/blob/master/examples/categories/index.md#category-archived)
 
 # newrelic-graphql-java-core
+
+❗ This library has been archived and will not be updated. 
 
 This library provides helpers for integrating [graphql-java](https://github.com/graphql-java/graphql-java) with your JVM application. These simplify schema configuration and input mapping, and are in active use for GraphQL services at New Relic.
 
